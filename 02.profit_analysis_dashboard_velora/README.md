@@ -85,10 +85,10 @@ Excel-Sales-Dashboard/
 
 ### Files
 
-**`dashboard3.xlsx`**  
+**`02.profit_analysis_dashboard_velora.xlsx`**  
 Complete Excel workbook containing the data analysis, PivotTables, charts, slicers, timeline, and dashboard.
 
-**`veloradashboardss.png`**  
+**`02.profit_analysis_dashboard_velora.png`**  
 Preview image of the completed dashboard.
 
 ---
